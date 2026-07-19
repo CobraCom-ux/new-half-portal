@@ -1,0 +1,6 @@
+{
+  "name": "Falco Mail Hosting & Webmail",
+  "description": "A comprehensive enterprise-grade Workforce Sales CRM & HRMS platform featuring cPanel-style corporate email hosting, Roundcube Webmail, shift calendars with personal timeclocks, recruitment pipelines, payroll settlements, and security audit logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
